@@ -24,7 +24,7 @@ body {
 .navbar-brand {
     font-size: 25px;
     font-weight: bold;
-    color: #655477 !important;
+    color: #655477;
 }
 
 .navbar-brand span {
@@ -32,13 +32,13 @@ body {
 }
 
 .nav-link {
-    color: #655477 !important;
+    color: #655477 ;
     margin: 0 10px;
     transition: 0.3s;
 }
 
 .nav-link:hover {
-    color: #b48cae !important;
+    color: #b48cae;
 }
 
 .shop-icons {
