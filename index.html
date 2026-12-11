@@ -1,37 +1,201 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>les bijoux</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <title>Bijoux Élégance</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- CSS personnalisé -->
     <link rel="stylesheet" href="assets/css/monstyle.css">
 </head>
-<body> 
-     
-  <nav class="navbar navbar-expand-sm bg-dark navbar-dark" w-100  class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#"><img src="assets/img/images.png" width="40"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="collapsibleNavbar">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="./page1.html">Colliers</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="page2.html">Bagues</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="page3.html">Boucles d'oreilles</a>
-        </li> 
 
-        
-       </div>
-      
+<body>
+
+    <!-- Barre de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Bijoux <span>Élégance</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-toggle="collapse" data-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Afficher le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ml-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="page1.html">Colliers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="page2.html">Bagues</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="page3.html">Boucles d'oreilles</a>
+                    </li>
+
+                </ul>
+
+                <!-- Panier et favoris -->
+                <div class="shop-icons">
+
+                    <button type="button" class="icon-button"
+                        id="favoritesButton" title="Mes favoris">
+                        ❤️ <span id="favoriteCount">0</span>
+                    </button>
+
+                    <button type="button" class="icon-button"
+                        id="cartButton" title="Mon panier">
+                        🛍️ <span id="cartCount">0</span>
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
     </nav>
-    <h1> <em>Make it simple</em></h1>
-    <img src="assets/img/5-bijoux-en-or-massif-pour-les-petits-budgets-moins-100-euros.webp" id="bijoux">
+
+
+    
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">LA BEAUTÉ DANS CHAQUE DÉTAIL</p>
+
+            <h1>Un bijou, une émotion.</h1>
+
+            <p>
+                Découvrez notre collection de bijoux élégants
+                pour illuminer chaque instant.
+            </p>
+
+            <a href="#collections" class="discover-button">
+                Découvrir la collection
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                class="zoom-image"
+                src="assets/img/5-bijoux-en-or-massif-pour-les-petits-budgets-moins-100-euros.webp"
+                alt="Collection de bijoux">
+
+        </div>
+
+    </header>
+
+
+    <!-- Section des collections -->
+    <section id="collections" class="collections container">
+
+        <p class="subtitle">NOTRE UNIVERS</p>
+
+        <h2>Nos collections</h2>
+
+        <div class="row">
+
+            <!-- Colliers -->
+            <div class="col-md-4 mb-4">
+
+                <div class="collection-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier1.jpg.jpg"
+                        alt="Collier">
+
+                    <h3>Colliers</h3>
+
+                    <a href="page1.html">Découvrir →</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bagues -->
+            <div class="col-md-4 mb-4">
+
+                <div class="collection-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/bagues1.jpg"
+                        alt="Bague">
+
+                    <h3>Bagues</h3>
+
+                    <a href="page2.html">Découvrir →</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Boucles d'oreilles -->
+            <div class="col-md-4 mb-4">
+
+                <div class="collection-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/bc1.jpg"
+                        alt="Boucles d'oreilles">
+
+                    <h3>Boucles d'oreilles</h3>
+
+                    <a href="page3.html">Découvrir →</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="quote">
+        <h2>La simplicité est le secret de l'élégance.</h2>
+        <p>Make it simple ✨</p>
+    </section>
+    <footer>
+        <p>© 2026 Bijoux Élégance - Tous droits réservés.</p>
+    </footer>
+
+
+    
+    <div id="toast" class="toast-message"></div>
+
+
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+
+    
+    <script src="assets/js/monscript.js"></script>
+
 </body>
 </html>

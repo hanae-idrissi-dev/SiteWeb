@@ -1,51 +1,244 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/monstyle1.css">
-    <script src="assets/js/monscript.js"></script>
-    <title>Colliers</title>
+    <title>Nos Colliers - Bijoux Élégance</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/styledepage.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-sm bg-dark navbar-dark" w-100 >
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#"><img src="assets/img/images.png" width="40"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="collapsibleNavbar">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="./page1.html">Colliers</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="page2.html">Bagues</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="page3.html">Boucles d'oreilles</a>
-        </li> 
+    <nav class="navbar navbar-expand-lg navbar-light">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Bijoux <span>Élégance</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-toggle="collapse" data-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ml-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+
+                    <li class="nav-item active">
+                        <a class="nav-link" href="page1.html">Colliers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="page2.html">Bagues</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="page3.html">Boucles d'oreilles</a>
+                    </li>
+
+                </ul>
+
+                
+                <div class="shop-icons">
+
+                    <button type="button" class="icon-button"
+                        id="favoritesButton">
+                        ❤️ <span id="favoriteCount">0</span>
+                    </button>
+
+                    <button type="button" class="icon-button"
+                        id="cartButton">
+                        🛍️ <span id="cartCount">0</span>
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    
+    <header class="page-header">
+        <p class="subtitle">NOTRE UNIVERS</p>
+        <h1>Nos Colliers</h1>
+        <p>Des bijoux délicats pour sublimer chaque instant.</p>
+    </header>
+
+
+    
+    <section class="container products-section">
+
+        <div class="row">
+
+            
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="product-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier1.jpg.jpg"
+                        alt="Collier 1">
+
+                    <h3>Collier Élégance</h3>
+                    <p>Un bijou délicat et raffiné.</p>
+
+                    <button type="button" class="add-cart"
+                        data-action="add-cart">
+                        Ajouter au panier
+                    </button>
+
+                    <button type="button" class="add-favorite"
+                        data-action="favorite">
+                        ❤️ Ajouter aux favoris
+                    </button>
+
+                </div>
+            </div>
+
+
+            
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="product-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier2.jpg"
+                        alt="Collier 2">
+
+                    <h3>Collier Chic</h3>
+                    <p>Une touche de beauté au quotidien.</p>
+
+                    <button type="button" class="add-cart"
+                        data-action="add-cart">
+                        Ajouter au panier
+                    </button>
+
+                    <button type="button" class="add-favorite"
+                        data-action="favorite">
+                        ❤️ Ajouter aux favoris
+                    </button>
+
+                </div>
+            </div>
+
+
+            
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="product-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier3.jpg"
+                        alt="Collier 3">
+
+                    <h3>Collier Douceur</h3>
+                    <p>La simplicité dans chaque détail.</p>
+
+                    <button type="button" class="add-cart"
+                        data-action="add-cart">
+                        Ajouter au panier
+                    </button>
+
+                    <button type="button" class="add-favorite"
+                        data-action="favorite">
+                        ❤️ Ajouter aux favoris
+                    </button>
+
+                </div>
+            </div>
+
+
+            
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="product-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier4.jpg"
+                        alt="Collier 4">
+
+                    <h3>Collier Lumière</h3>
+                    <p>Un style élégant et intemporel.</p>
+
+                    <button type="button" class="add-cart"
+                        data-action="add-cart">
+                        Ajouter au panier
+                    </button>
+
+                    <button type="button" class="add-favorite"
+                        data-action="favorite">
+                        ❤️ Ajouter aux favoris
+                    </button>
+
+                </div>
+            </div>
+
 
         
-       </div>
-      
-    </nav>
-    <h1>Nos Colliers</h1>
-     <div id="div1">
-    <span><img class="m" src="assets/img/collier1.jpg.jpg"onclick="commander()" > </span>
-      <span><img class="m" src="assets/img/collier2.jpg" onclick="commander()" > </span>
-     </div>
-     <div id="div2"></div>
-       <span><img  class="m" src="assets/img/collier3.jpg"  onclick="commander()"> </span>
-     <span><img   class="m" src= "assets/img/collier4.jpg"  onclick="commander()"  ></span>
-    </div>
-    <div id="div3">
-     <span><img  class="m"  src="assets/img/collier5.jpg" onclick="commander()"> </span>
-      <span><img  class="m"  src="assets/img/collier6.jpg"onclick="commander()" > </span>
-      </div>
-     
-    
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="product-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier5.jpg"
+                        alt="Collier 5">
+
+                    <h3>Collier Romance</h3>
+                    <p>Un bijou pour toutes les occasions.</p>
+
+                    <button type="button" class="add-cart"
+                        data-action="add-cart">
+                        Ajouter au panier
+                    </button>
+
+                    <button type="button" class="add-favorite"
+                        data-action="favorite">
+                        ❤️ Ajouter aux favoris
+                    </button>
+
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6 mb-4">
+                <div class="product-card">
+
+                    <img class="zoom-image"
+                        src="assets/img/collier6.jpg"
+                        alt="Collier 6">
+
+                    <h3>Collier Prestige</h3>
+                    <p>Une élégance qui ne passe pas inaperçue.</p>
+
+                    <button type="button" class="add-cart"
+                        data-action="add-cart">
+                        Ajouter au panier
+                    </button>
+
+                    <button type="button" class="add-favorite"
+                        data-action="favorite">
+                        ❤️ Ajouter aux favoris
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <div id="toast" class="toast-message"></div>
+    <footer>
+        <p>© 2026 Bijoux Élégance - Tous droits réservés.</p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <script src="assets/js/mespages.js"></script>
 
 </body>
 </html>
+
